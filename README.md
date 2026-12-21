@@ -44,6 +44,12 @@ module.exports = {
 };
 ```
 
+## 📸 Preview
+
+![Preview WA Command Kit](docs/preview-wa-command-kit.png)
+
+<sub>Keluaran nyata dari `ls -R src` & `node src/command_parser.js`.</sub>
+
 ## Roadmap
 
 - [ ] Dokumentasikan struktur command module
